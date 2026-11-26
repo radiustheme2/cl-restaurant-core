@@ -3,7 +3,7 @@
 Plugin Name: CL Restaurant Core
 Plugin URI: https://www.radiustheme.com
 Description: CL Restaurant Core Plugin for Listing Restaurant Theme
-Version: 2.2.1
+Version: 2.2.2
 Author: RadiusTheme
 Text Domain: cl-restaurant-core
 Domain Path: /languages
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'CL_RESTAURANT_CORE' ) ) {
-	define( 'CL_RESTAURANT_CORE', '2.2.1' );
+	define( 'CL_RESTAURANT_CORE', '2.2.2' );
 	define( 'CL_RESTAURANT_CORE_SCRIPT_VER', ( WP_DEBUG ) ? time() : CL_RESTAURANT_CORE );
 	define( 'CL_RESTAURANT_CORE_THEME_PREFIX', 'cl_restaurant' );
 	define( 'CL_RESTAURANT_CORE_CPT', 'cl_restaurant' );

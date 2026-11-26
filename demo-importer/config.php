@@ -104,6 +104,14 @@ return [
 		'Checkout',
 	],
 
+	// RTCL page settings to rebuild after import (rtcl_advanced_settings key => page title).
+	'rtcl_pages'           => [
+		'listings'     => 'Listings',
+		'listing_form' => 'Listing Form',
+		'myaccount'    => 'My Account',
+		'checkout'     => 'Checkout',
+	],
+
 	// Pre-import options.
 	'pre_import_options'   => [
 		'elementor_experiment-e_font_icon_svg' => 'inactive',
